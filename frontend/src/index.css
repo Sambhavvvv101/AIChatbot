@@ -1,0 +1,83 @@
+:root {
+  --text: #53606a;
+  --text-h: #13262d;
+  --bg: #f7f4ec;
+  --surface: rgba(255, 255, 255, 0.9);
+  --surface-soft: #edf7f4;
+  --border: rgba(27, 49, 55, 0.12);
+  --accent: #22776f;
+  --accent-strong: #e26347;
+  --gold: #d7a83b;
+  --shadow-soft: 0 18px 48px rgba(27, 49, 55, 0.1);
+  --sans: Aptos, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --heading: Aptos, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  font: 15px/1.55 var(--sans);
+  letter-spacing: 0;
+  color: var(--text);
+  background:
+    linear-gradient(135deg, rgba(34, 119, 111, 0.1) 0 25%, transparent 25% 100%) 0 0 / 28px 28px,
+    linear-gradient(180deg, #fffdfa 0%, var(--bg) 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+a,
+button,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-h);
+  font-family: var(--heading);
+  font-weight: 760;
+  line-height: 1.12;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin: 0.55rem 0 0.8rem;
+}
+
+h2 {
+  font-size: clamp(1.25rem, 1.7vw, 1.65rem);
+  margin-bottom: 0.45rem;
+}
+
+h3 {
+  font-size: 1rem;
+  margin-bottom: 0.35rem;
+}
